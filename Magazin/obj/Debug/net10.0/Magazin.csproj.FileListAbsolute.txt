@@ -1,0 +1,14 @@
+/Users/dasta/Magazin/bin/Debug/net10.0/Magazin
+/Users/dasta/Magazin/bin/Debug/net10.0/Magazin.deps.json
+/Users/dasta/Magazin/bin/Debug/net10.0/Magazin.runtimeconfig.json
+/Users/dasta/Magazin/bin/Debug/net10.0/Magazin.dll
+/Users/dasta/Magazin/bin/Debug/net10.0/Magazin.pdb
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.AssemblyInfoInputs.cache
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.AssemblyInfo.cs
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.csproj.CoreCompileInputs.cache
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.dll
+/Users/dasta/Magazin/obj/Debug/net10.0/refint/Magazin.dll
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.pdb
+/Users/dasta/Magazin/obj/Debug/net10.0/Magazin.genruntimeconfig.cache
+/Users/dasta/Magazin/obj/Debug/net10.0/ref/Magazin.dll
